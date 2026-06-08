@@ -1,0 +1,6 @@
+{
+  "name": "Sonic Player",
+  "description": "Tactile premium Neumorphism music player featuring storage scanning, artist/album/track organization, repeat/shuffle play modes, crossfade, and customizable ambient accent colors.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
